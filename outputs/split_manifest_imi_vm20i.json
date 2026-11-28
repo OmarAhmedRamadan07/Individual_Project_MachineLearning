@@ -1,0 +1,113 @@
+{
+  "machine": "imi_vm20i",
+  "task": "label 1 (abnormal) versus label 0 (normal); label 2 excluded",
+  "condition_definition": "machine | tool | workpiece (provisional)",
+  "parameters": {
+    "MIN_RUNS_WITH_ABNORMAL": 3,
+    "MIN_SEC_ABNORMAL": 20.0,
+    "MIN_SEC_NORMAL": 100.0,
+    "MIN_VAL_SEC_ABNORMAL": 30.0,
+    "MIN_VAL_SEC_NORMAL": 100.0
+  },
+  "folds": {
+    "fold_1": {
+      "test_condition": "imi_vm20i | A | AA 6061",
+      "val_condition": "imi_vm20i | E | AISI 1018",
+      "train_runs": [
+        "dataset1",
+        "dataset7",
+        "dataset8",
+        "dataset9",
+        "dataset10",
+        "dataset11",
+        "dataset12",
+        "dataset13",
+        "dataset14",
+        "dataset22",
+        "dataset23",
+        "dataset26",
+        "dataset27",
+        "dataset31",
+        "dataset32",
+        "dataset33",
+        "dataset34",
+        "dataset35",
+        "dataset36",
+        "dataset37"
+      ],
+      "val_runs": [
+        "dataset15",
+        "dataset16",
+        "dataset17",
+        "dataset18",
+        "dataset19",
+        "dataset20",
+        "dataset21"
+      ],
+      "test_runs": [
+        "dataset5",
+        "dataset6",
+        "dataset24",
+        "dataset25",
+        "dataset28",
+        "dataset29",
+        "dataset30"
+      ],
+      "excluded_label2_only_runs": [
+        "dataset2",
+        "dataset3",
+        "dataset4"
+      ]
+    },
+    "fold_2": {
+      "test_condition": "imi_vm20i | E | AISI 1018",
+      "val_condition": "imi_vm20i | E | AISI 4140",
+      "train_runs": [
+        "dataset1",
+        "dataset5",
+        "dataset6",
+        "dataset7",
+        "dataset8",
+        "dataset9",
+        "dataset10",
+        "dataset11",
+        "dataset12",
+        "dataset13",
+        "dataset14",
+        "dataset22",
+        "dataset23",
+        "dataset24",
+        "dataset25",
+        "dataset26",
+        "dataset28",
+        "dataset29",
+        "dataset30",
+        "dataset31",
+        "dataset32",
+        "dataset33",
+        "dataset34"
+      ],
+      "val_runs": [
+        "dataset27",
+        "dataset35",
+        "dataset36",
+        "dataset37"
+      ],
+      "test_runs": [
+        "dataset15",
+        "dataset16",
+        "dataset17",
+        "dataset18",
+        "dataset19",
+        "dataset20",
+        "dataset21"
+      ],
+      "excluded_label2_only_runs": [
+        "dataset2",
+        "dataset3",
+        "dataset4"
+      ]
+    }
+  },
+  "manifest_sha256": "043db3ab2afb321d530b5eb3a9f5cb672ddceb881fbad3c4516a8734571fd3b0"
+}

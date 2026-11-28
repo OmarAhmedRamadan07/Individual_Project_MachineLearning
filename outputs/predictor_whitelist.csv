@@ -1,0 +1,130 @@
+machine,column,status,category,reason
+imi_vm20i,time,excluded,time_index,"time stamp: used only to build windows, never as a predictor"
+imi_vm20i,COR_Status,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,Controller_Mode,excluded,operating_mode,operating mode: mapping not verified
+imi_vm20i,EStop_State,excluded,stop_or_operator_state,stop or execution state: may reveal operator intervention
+imi_vm20i,Machine_Mode,excluded,operating_mode,operating mode: mapping not verified
+imi_vm20i,avail,excluded,availability_flag,availability flag: not diagnostic of cutting
+imi_vm20i,dev_asset_chg,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,dev_asset_rem,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,Block_Number,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,Current_Tool,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,Execution,excluded,stop_or_operator_state,stop or execution state: may reveal operator intervention
+imi_vm20i,Part_Count,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,Program_Name_Editing,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,Program_Name_Running,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vm20i,Machine_Time,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+imi_vm20i,Spindle_Time,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+imi_vm20i,energy,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,watt,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,Feed_Override,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vm20i,Feed_Rate,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vm20i,Program_Runtime_Seconds,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+imi_vm20i,Rapid_Override,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vm20i,Rapid_Speed,excluded,unverified,matched no rule: excluded by default until its meaning is verified
+imi_vm20i,S_Axis_Load,allowed,spindle_load,controller spindle load (scale differs between machines: do not compare across machines yet)
+imi_vm20i,Spindle_Override,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vm20i,Spindle_Speed,allowed,spindle_speed,controller spindle speed (units checked against N in the next section)
+imi_vm20i,smapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,smarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,smcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,smdisp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,smvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,X_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vm20i,X_Position,excluded,position,axis position: mapping and scale not verified
+imi_vm20i,xmapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,xmarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,xmcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,xmdisp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,xmvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,Y_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vm20i,Y_Position,excluded,position,axis position: mapping and scale not verified
+imi_vm20i,ymapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,ymarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,ymcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,ymdisp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,ymvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,Z_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vm20i,Z_Position,excluded,position,axis position: mapping and scale not verified
+imi_vm20i,zmapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,zmarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,zmcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,zmdisp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vm20i,zmvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,time,excluded,time_index,"time stamp: used only to build windows, never as a predictor"
+imi_vmx30ui,COR_Status,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,Controller_Mode,excluded,operating_mode,operating mode: mapping not verified
+imi_vmx30ui,EStop_State,excluded,stop_or_operator_state,stop or execution state: may reveal operator intervention
+imi_vmx30ui,Machine_Mode,excluded,operating_mode,operating mode: mapping not verified
+imi_vmx30ui,avail,excluded,availability_flag,availability flag: not diagnostic of cutting
+imi_vmx30ui,dev_asset_chg,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,dev_asset_rem,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,Block_Number,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,Current_Tool,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,Execution,excluded,stop_or_operator_state,stop or execution state: may reveal operator intervention
+imi_vmx30ui,Part_Count,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,Program_Name_Editing,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,Program_Name_Running,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+imi_vmx30ui,A_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,A_Position,excluded,position,axis position: mapping and scale not verified
+imi_vmx30ui,C_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,C_Position,excluded,position,axis position: mapping and scale not verified
+imi_vmx30ui,Machine_Time,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+imi_vmx30ui,Spindle_Time,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+imi_vmx30ui,energy,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,watt,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,Feed_Override,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,Feed_Rate,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,Program_Runtime_Seconds,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+imi_vmx30ui,Rapid_Override,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,Rapid_Speed,excluded,unverified,matched no rule: excluded by default until its meaning is verified
+imi_vmx30ui,S_Axis_Load,allowed,spindle_load,controller spindle load (scale differs between machines: do not compare across machines yet)
+imi_vmx30ui,Spindle_Override,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,Spindle_Speed,allowed,spindle_speed,controller spindle speed (units checked against N in the next section)
+imi_vmx30ui,smapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,smarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,smcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,smtemp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,smvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,X_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,X_Position,excluded,position,axis position: mapping and scale not verified
+imi_vmx30ui,xmapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,xmarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,xmcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,xmtemp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,xmvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,Y_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,Y_Position,excluded,position,axis position: mapping and scale not verified
+imi_vmx30ui,ymapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,ymarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,ymcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,ymtemp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,ymvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,Z_Axis_Load,excluded,feed_override_axis_load,"feed, override or axis load: lab machines only, units not verified"
+imi_vmx30ui,Z_Position,excluded,position,axis position: mapping and scale not verified
+imi_vmx30ui,zmapeak,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,zmarms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,zmcrest,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,zmtemp,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+imi_vmx30ui,zmvrms,excluded,external_measurement,"externally measured power, vibration, displacement or temperature: not available in deployment"
+tmf_vf10,time,excluded,time_index,"time stamp: used only to build windows, never as a predictor"
+tmf_vf10,avail,excluded,availability_flag,availability flag: not diagnostic of cutting
+tmf_vf10,block_num,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+tmf_vf10,estop,excluded,stop_or_operator_state,stop or execution state: may reveal operator intervention
+tmf_vf10,execution,excluded,stop_or_operator_state,stop or execution state: may reveal operator intervention
+tmf_vf10,mode,excluded,operating_mode,operating mode: mapping not verified
+tmf_vf10,part_count,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+tmf_vf10,program,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+tmf_vf10,tool_num,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+tmf_vf10,vf10_50_asset_chg,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+tmf_vf10,vf10_50_asset_rem,excluded,setup_identifier,"program, block, tool, part or asset identifier: may reveal the experimental setup"
+tmf_vf10,last_cycle_time,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+tmf_vf10,motion_time,excluded,timer,timer or counter: may reveal run progress; mapping not verified
+tmf_vf10,s_load,allowed,spindle_load,controller spindle load (scale differs between machines: do not compare across machines yet)
+tmf_vf10,s_speed,allowed,spindle_speed,controller spindle speed (units checked against N in the next section)
+tmf_vf10,xpm,excluded,position,axis position: mapping and scale not verified
+tmf_vf10,xpw,excluded,position,axis position: mapping and scale not verified
+tmf_vf10,ypm,excluded,position,axis position: mapping and scale not verified
+tmf_vf10,ypw,excluded,position,axis position: mapping and scale not verified
+tmf_vf10,zpm,excluded,position,axis position: mapping and scale not verified
+tmf_vf10,zpw,excluded,position,axis position: mapping and scale not verified

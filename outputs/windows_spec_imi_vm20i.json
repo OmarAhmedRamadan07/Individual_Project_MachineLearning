@@ -1,0 +1,39 @@
+{
+  "machine": "imi_vm20i",
+  "window_sec": 1.0,
+  "stride_sec": 0.5,
+  "grid_sec": 0.1,
+  "max_age_sec": 5.0,
+  "stats": [
+    "mean",
+    "std",
+    "min",
+    "max",
+    "last",
+    "delta"
+  ],
+  "feature_columns": [
+    "speed_mean",
+    "speed_std",
+    "speed_min",
+    "speed_max",
+    "speed_last",
+    "speed_delta",
+    "load_mean",
+    "load_std",
+    "load_min",
+    "load_max",
+    "load_last",
+    "load_delta"
+  ],
+  "non_predictor_columns": [
+    "n_updates",
+    "age_at_end"
+  ],
+  "channels": {
+    "speed": "Spindle_Speed",
+    "load": "S_Axis_Load"
+  },
+  "policy": "trailing windows; last known value carried forward; kept only if completely inside one label 0 or 1 segment; speed clipped at 0; no scaling here",
+  "n_windows": 7818
+}
