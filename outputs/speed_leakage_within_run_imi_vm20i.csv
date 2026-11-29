@@ -1,0 +1,11 @@
+run,condition,n0,n1,speed_mean,load_mean,load_max,load_std
+dataset16,imi_vm20i | E | AISI 1018,47,24,0.6,0.79,0.81,0.73
+dataset17,imi_vm20i | E | AISI 1018,8,6,0.67,0.6,0.69,0.52
+dataset18,imi_vm20i | E | AISI 1018,8,3,1.0,0.75,1.0,0.67
+dataset25,imi_vm20i | A | AA 6061,58,397,0.93,0.93,0.92,0.71
+dataset27,imi_vm20i | E | AISI 4140,98,65,0.62,0.68,0.73,0.6
+dataset28,imi_vm20i | A | AA 6061,422,190,0.68,0.67,0.7,0.72
+dataset29,imi_vm20i | A | AA 6061,169,440,0.57,0.56,0.5,0.5
+dataset30,imi_vm20i | A | AA 6061,385,228,0.57,0.54,0.51,0.53
+dataset5,imi_vm20i | A | AA 6061,38,51,0.62,0.79,0.83,0.65
+dataset6,imi_vm20i | A | AA 6061,418,198,0.75,0.55,0.62,0.68

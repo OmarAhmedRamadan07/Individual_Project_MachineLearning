@@ -1,0 +1,82 @@
+machine,meaning,column,to_confirm,found_in_xml,id,name,category,type,subType,units,nativeUnits,component
+imi_vm20i,time stamp,time,False,False,,,,,,,,
+imi_vmx30ui,time stamp,time,False,False,,,,,,,,
+tmf_vf10,time stamp,time,False,False,,,,,,,,
+imi_vm20i,availability,avail,False,True,avail,,EVENT,AVAILABILITY,,,,default
+imi_vmx30ui,availability,avail,False,True,avail,,EVENT,AVAILABILITY,,,,default
+tmf_vf10,availability,avail,False,True,avail,,EVENT,AVAILABILITY,,,,vf10/50_machine1
+imi_vm20i,emergency stop,EStop_State,False,True,EStop_State,,EVENT,EMERGENCY_STOP,,,,controller
+imi_vmx30ui,emergency stop,EStop_State,False,True,EStop_State,,EVENT,EMERGENCY_STOP,,,,controller
+tmf_vf10,emergency stop,estop,False,True,estop,Emergency_Stop,EVENT,EMERGENCY_STOP,,,,controller
+imi_vm20i,execution state,Execution,False,True,Execution,,EVENT,EXECUTION,,,,Path
+imi_vmx30ui,execution state,Execution,False,True,Execution,,EVENT,EXECUTION,,,,Path
+tmf_vf10,execution state,execution,False,True,execution,Execution,EVENT,EXECUTION,,,,Path
+imi_vm20i,controller mode,Controller_Mode,True,True,Controller_Mode,,EVENT,CONTROLLER_MODE,,,,controller
+imi_vm20i,controller mode,Machine_Mode,True,True,Machine_Mode,,EVENT,FUNCTIONAL_MODE,,,,controller
+imi_vmx30ui,controller mode,Controller_Mode,True,True,Controller_Mode,,EVENT,CONTROLLER_MODE,,,,controller
+imi_vmx30ui,controller mode,Machine_Mode,True,True,Machine_Mode,,EVENT,FUNCTIONAL_MODE,,,,controller
+tmf_vf10,controller mode,mode,True,True,mode,Controller_Mode,EVENT,CONTROLLER_MODE,,,,controller
+imi_vm20i,block number,Block_Number,False,True,Block_Number,,EVENT,LINE,,,,Path
+imi_vmx30ui,block number,Block_Number,False,True,Block_Number,,EVENT,LINE,,,,Path
+tmf_vf10,block number,block_num,False,True,block_num,Block_Number,EVENT,LINE_NUMBER,,,,Path
+imi_vm20i,part count,Part_Count,False,True,Part_Count,,EVENT,PART_COUNT,ALL,,,Path
+imi_vmx30ui,part count,Part_Count,False,True,Part_Count,,EVENT,PART_COUNT,ALL,,,Path
+tmf_vf10,part count,part_count,False,True,part_count,Part_Count,EVENT,PART_COUNT,ALL,,,Path
+imi_vm20i,running program,Program_Name_Running,False,True,Program_Name_Running,,EVENT,PROGRAM,,,,Path
+imi_vmx30ui,running program,Program_Name_Running,False,True,Program_Name_Running,,EVENT,PROGRAM,,,,Path
+tmf_vf10,running program,program,False,True,program,Program,EVENT,PROGRAM,,,,Path
+imi_vm20i,tool number,Current_Tool,False,True,Current_Tool,,EVENT,TOOL_NUMBER,,,,Path
+imi_vmx30ui,tool number,Current_Tool,False,True,Current_Tool,,EVENT,TOOL_NUMBER,,,,Path
+tmf_vf10,tool number,tool_num,False,True,tool_num,Current_Tool_Number,EVENT,TOOL_NUMBER,,,,Path
+imi_vm20i,spindle speed,Spindle_Speed,False,True,Spindle_Speed,,SAMPLE,ROTARY_VELOCITY,ACTUAL,REVOLUTION/MINUTE,REVOLUTION/MINUTE,S
+imi_vmx30ui,spindle speed,Spindle_Speed,False,True,Spindle_Speed,,SAMPLE,ROTARY_VELOCITY,ACTUAL,REVOLUTION/MINUTE,REVOLUTION/MINUTE,S
+tmf_vf10,spindle speed,s_speed,False,True,s_speed,Spindle_Speed,SAMPLE,ROTARY_VELOCITY,ACTUAL,REVOLUTION/MINUTE,REVOLUTION/MINUTE,S
+imi_vm20i,spindle load,S_Axis_Load,False,True,S_Axis_Load,,SAMPLE,ROTARY_VELOCITY,ACTUAL,PERCENT,PERCENT,S
+imi_vmx30ui,spindle load,S_Axis_Load,False,True,S_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,S
+tmf_vf10,spindle load,s_load,False,True,s_load,Spindle_Load,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,S
+imi_vm20i,x position,X_Position,True,True,X_Position,,SAMPLE,POSITION,ACTUAL,MILLIMETER,,X
+imi_vmx30ui,x position,X_Position,True,True,X_Position,,SAMPLE,POSITION,,MILLIMETER,,X
+tmf_vf10,x position,xpm,True,True,xpm,X_Position_Machine,SAMPLE,POSITION,ACTUAL,MILLIMETER,,X
+tmf_vf10,x position,xpw,True,True,xpw,X_Position_Work,SAMPLE,POSITION,ACTUAL,MILLIMETER,,X
+imi_vm20i,y position,Y_Position,True,True,Y_Position,,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Y
+imi_vmx30ui,y position,Y_Position,True,True,Y_Position,,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Y
+tmf_vf10,y position,ypm,True,True,ypm,Y_Position_Machine,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Y
+tmf_vf10,y position,ypw,True,True,ypw,Y_Position_Work,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Y
+imi_vm20i,z position,Z_Position,True,True,Z_Position,,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Z
+imi_vmx30ui,z position,Z_Position,True,True,Z_Position,,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Z
+tmf_vf10,z position,zpm,True,True,zpm,Z_Position_Machine,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Z
+tmf_vf10,z position,zpw,True,True,zpw,Z_Position_Work,SAMPLE,POSITION,ACTUAL,MILLIMETER,,Z
+imi_vm20i,asset change/removal,dev_asset_chg,False,True,dev_asset_chg,,EVENT,ASSET_CHANGED,,,,default
+imi_vm20i,asset change/removal,dev_asset_rem,False,True,dev_asset_rem,,EVENT,ASSET_REMOVED,,,,default
+imi_vmx30ui,asset change/removal,dev_asset_chg,False,True,dev_asset_chg,,EVENT,ASSET_CHANGED,,,,default
+imi_vmx30ui,asset change/removal,dev_asset_rem,False,True,dev_asset_rem,,EVENT,ASSET_REMOVED,,,,default
+tmf_vf10,asset change/removal,vf10_50_asset_chg,False,False,,,,,,,,
+tmf_vf10,asset change/removal,vf10_50_asset_rem,False,False,,,,,,,,
+imi_vm20i,timers,Machine_Time,True,True,Machine_Time,,SAMPLE,ACCUMULATED_TIME,,SECOND,,controller
+imi_vm20i,timers,Spindle_Time,True,True,Spindle_Time,,SAMPLE,ACCUMULATED_TIME,,SECOND,,controller
+imi_vm20i,timers,Program_Runtime_Seconds,True,True,Program_Runtime_Seconds,,SAMPLE,ACCUMULATED_TIME,,SECOND,,Path
+imi_vmx30ui,timers,Machine_Time,True,True,Machine_Time,,SAMPLE,ACCUMULATED_TIME,,SECOND,,controller
+imi_vmx30ui,timers,Spindle_Time,True,True,Spindle_Time,,SAMPLE,ACCUMULATED_TIME,,SECOND,,controller
+imi_vmx30ui,timers,Program_Runtime_Seconds,True,True,Program_Runtime_Seconds,,SAMPLE,ACCUMULATED_TIME,,SECOND,,Path
+tmf_vf10,timers,motion_time,True,True,motion_time,Total_Motion_Time,SAMPLE,ACCUMULATED_TIME,,SECOND,,controller
+tmf_vf10,timers,last_cycle_time,True,True,last_cycle_time,Last_Cycle_Time,SAMPLE,PROCESS_TIMER,PROCESS,SECOND,,Path
+imi_vm20i,"feed rate, rapid speed",Feed_Rate,False,True,Feed_Rate,,SAMPLE,PATH_FEEDRATE,ACTUAL,MILLIMETER/SECOND,MILLIMETER/SECOND,Path
+imi_vm20i,"feed rate, rapid speed",Rapid_Speed,False,True,Rapid_Speed,,SAMPLE,AXIS_FEEDRATE,,MILLIMETER/SECOND,MILLIMETER/SECOND,Path
+imi_vmx30ui,"feed rate, rapid speed",Feed_Rate,False,True,Feed_Rate,,SAMPLE,PATH_FEEDRATE,ACTUAL,MILLIMETER/SECOND,MILLIMETER/SECOND,Path
+imi_vmx30ui,"feed rate, rapid speed",Rapid_Speed,False,True,Rapid_Speed,,SAMPLE,AXIS_FEEDRATE,,MILLIMETER/SECOND,MILLIMETER/SECOND,Path
+imi_vm20i,overrides,Feed_Override,False,True,Feed_Override,,SAMPLE,PATH_FEEDRATE_OVERRIDE,,PERCENT,PERCENT,Path
+imi_vm20i,overrides,Spindle_Override,False,True,Spindle_Override,,SAMPLE,ROTARY_VELOCITY_OVERRIDE,ACTUAL,PERCENT,PERCENT,S
+imi_vm20i,overrides,Rapid_Override,False,True,Rapid_Override,,SAMPLE,PATH_FEEDRATE_OVERRIDE,RAPID,PERCENT,PERCENT,Path
+imi_vmx30ui,overrides,Feed_Override,False,True,Feed_Override,,SAMPLE,PATH_FEEDRATE_OVERRIDE,,PERCENT,PERCENT,Path
+imi_vmx30ui,overrides,Spindle_Override,False,True,Spindle_Override,,SAMPLE,ROTARY_VELOCITY_OVERRIDE,,PERCENT,PERCENT,S
+imi_vmx30ui,overrides,Rapid_Override,False,True,Rapid_Override,,SAMPLE,PATH_FEEDRATE_OVERRIDE,RAPID,PERCENT,PERCENT,Path
+imi_vm20i,"x, y, z axis load",X_Axis_Load,False,True,X_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,X
+imi_vm20i,"x, y, z axis load",Y_Axis_Load,False,True,Y_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,Y
+imi_vm20i,"x, y, z axis load",Z_Axis_Load,False,True,Z_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,Z
+imi_vmx30ui,"x, y, z axis load",X_Axis_Load,False,True,X_Axis_Load,,SAMPLE,LOAD,,PERCENT,PERCENT,X
+imi_vmx30ui,"x, y, z axis load",Y_Axis_Load,False,True,Y_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,Y
+imi_vmx30ui,"x, y, z axis load",Z_Axis_Load,False,True,Z_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,Z
+imi_vmx30ui,"a, c axis load and position",A_Axis_Load,False,True,A_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,A
+imi_vmx30ui,"a, c axis load and position",C_Axis_Load,False,True,C_Axis_Load,,SAMPLE,LOAD,ACTUAL,PERCENT,PERCENT,C
+imi_vmx30ui,"a, c axis load and position",A_Position,False,True,A_Position,,SAMPLE,ANGLE,ACTUAL,DEGREE,,A
+imi_vmx30ui,"a, c axis load and position",C_Position,False,True,C_Position,,SAMPLE,ANGLE,ACTUAL,DEGREE,,C
