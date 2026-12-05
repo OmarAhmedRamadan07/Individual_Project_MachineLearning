@@ -1,0 +1,13 @@
+fold,model,lam,val_pr_auc,temperature
+1,student_load,,,
+1,teacher_load_sound,,,
+1,distill,1.0,0.6274101168296341,
+1,confdistill,1.0,0.6198942778086208,
+1,lupi_gen_distill,1.0,0.6274101168296341,1.0
+1,lupi_hallucination,,,
+2,student_load,,,
+2,teacher_load_sound,,,
+2,distill,0.0,0.41572113335215277,
+2,confdistill,0.0,0.41572113335215277,
+2,lupi_gen_distill,0.0,0.41572113335215277,1.0
+2,lupi_hallucination,,,

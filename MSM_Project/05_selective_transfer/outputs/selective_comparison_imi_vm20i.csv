@@ -1,0 +1,15 @@
+fold,model_a,model_b,pr_auc_diff,ci_low,ci_high,share_a_better,claim_a_better
+1,selective_both,uniform_distill,0.008061291030528822,-0.008830848840008398,0.02474247380947108,0.818,False
+1,selective_both,student_load,3.5017061511932733e-07,0.0,2.3659108059251296e-06,0.412,False
+1,selective_both,only_recoverability,0.008047913965451538,-0.008769176070372975,0.024644458076981797,0.818,False
+1,selective_both,only_benefit,0.0,0.0,0.0,0.0,False
+1,selective_both,random_weights_mean_score,0.0033276572669356384,-0.004642288881054002,0.011084046414886417,0.818,False
+1,selective_both,shuffled_labels,0.002618283114945108,-0.0047357141406246805,0.00987280960935999,0.766,False
+1,uniform_distill,student_load,-0.008060940859913704,-0.02474247380947109,0.008830848840008398,0.182,False
+2,selective_both,uniform_distill,0.0,0.0,0.0,0.0,False
+2,selective_both,student_load,1.0806474112642405e-18,0.0,2.7755575615628914e-17,0.040983606557377046,False
+2,selective_both,only_recoverability,0.0,0.0,0.0,0.0,False
+2,selective_both,only_benefit,0.0,0.0,0.0,0.0,False
+2,selective_both,random_weights_mean_score,0.0,0.0,0.0,0.0,False
+2,selective_both,shuffled_labels,0.0,0.0,0.0,0.0,False
+2,uniform_distill,student_load,1.0806474112642405e-18,0.0,2.7755575615628914e-17,0.040983606557377046,False
